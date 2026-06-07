@@ -1,0 +1,14 @@
+{
+    "targets": ["192.168.1.0/24", "10.0.0.0/24"],
+    "ports": "22,80,443,8080",
+    "masscan_rate": 1000,
+    "interface": "eth0",
+    "scan_interval_seconds": 3600,
+    "nmap_enabled": true,
+    "telegram": {
+        "enabled": false
+    },
+    "email": {
+        "enabled": false
+    }
+}
